@@ -1,0 +1,14 @@
+[Desktop Entry]
+Type=Application
+Name=Input Gestures
+Name[ar]=Input Gestures — مركز الاختصارات
+GenericName=Shortcuts manager
+GenericName[ar]=مدير الاختصارات
+Comment=عرض وتعديل وحذف كل اختصارات لينكس وكل البرامج المثبتة
+Comment[en]=View, change and delete every keyboard shortcut and installed program
+Exec=input-gestures
+Icon=input-gestures
+Terminal=false
+Categories=Utility;Settings;
+Keywords=shortcuts;keyboard;keys;gestures;اختصارات;كيبورد;
+StartupNotify=true
